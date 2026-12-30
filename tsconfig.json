@@ -9,10 +9,11 @@
     "types": ["node"]
   },
   "include": [
-    "tests/**/*.ts",
-    "pages/**/*.ts",
-    "fixture/**/*.ts",
-    "test-data/**/*.ts",
-    "playwright.config.ts"
-  ]
+  "tests/**/*.ts",
+  "pages/**/*.ts",
+  "fixture/**/*.ts",
+  "api/**/*.ts",
+  "test-data/**/*.ts",
+  "playwright.config.ts"
+]
 }
