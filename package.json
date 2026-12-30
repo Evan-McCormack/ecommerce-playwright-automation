@@ -10,12 +10,14 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
   "directories": {
     "test": "tests"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "playwright": "^1.66.1",
     "playwright-core": "^1.66.1",
     "undici-types": "^8.9.0"
